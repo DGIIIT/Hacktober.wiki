@@ -18,4 +18,5 @@ These people contributed to DG IIIT as part of Hacktober Fest 2019 and received 
 * Himanshu Ranjan
 * Nitish Rawat
 * Hitesh Sahu
+* Nikunj Kumar
 
