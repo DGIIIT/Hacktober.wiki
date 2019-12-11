@@ -1,1 +1,1 @@
-Hacktober Fest
+> By the courtesy of **_DG IIIT_**
